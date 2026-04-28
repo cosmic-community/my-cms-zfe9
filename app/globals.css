@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(135deg, #0f0a2e 0%, #1e1b4b 50%, #2e1065 100%);
+  background-attachment: fixed;
+  color: #e0e7ff;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.starry-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.starry-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: 
+    radial-gradient(2px 2px at 20% 30%, white, transparent),
+    radial-gradient(1px 1px at 60% 70%, white, transparent),
+    radial-gradient(1px 1px at 80% 10%, white, transparent),
+    radial-gradient(2px 2px at 40% 80%, white, transparent),
+    radial-gradient(1px 1px at 90% 50%, white, transparent);
+  background-size: 200% 200%;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.glow-text {
+  text-shadow: 0 0 20px rgba(167, 139, 250, 0.5);
+}
+
+.cosmic-card {
+  background: rgba(46, 16, 101, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  transition: all 0.3s ease;
+}
+
+.cosmic-card:hover {
+  border-color: rgba(167, 139, 250, 0.5);
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+}
+
+.cosmic-button {
+  background: linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%);
+  border: 1px solid rgba(167, 139, 250, 0.5);
+  transition: all 0.3s ease;
+}
+
+.cosmic-button:hover {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+  transform: translateY(-2px);
+}
+
+.prose-cosmic {
+  color: #e0e7ff;
+}
+
+.prose-cosmic h1, .prose-cosmic h2, .prose-cosmic h3, .prose-cosmic h4 {
+  color: #fbbf24;
+}
+
+.prose-cosmic a {
+  color: #a78bfa;
+}
+
+.prose-cosmic strong {
+  color: #fbbf24;
+}
